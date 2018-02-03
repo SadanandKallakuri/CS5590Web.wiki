@@ -73,4 +73,17 @@ Similarly I have provided screenshots for another Course <b>Design Analysis And 
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab1/Assignment1/Documentation/daaseatsdec.JPG">
 </p><hr><br>
-Similarly for various combinations like Medicine, Dental have corresponding courses and the same functionality has been implemented.All the screenshots for some of the implementations are pushed in GitHub documentation folder.
+Similarly for various combinations like Medicine, Dental have corresponding courses and the same functionality has been implemented.All the screenshots for some of the implementations are pushed to GitHub documentation folder. Some of the other screenshots are shown below.
+<u><b>Medical Course:</u></b><br><br>
+<p align="center">
+ <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab1/Assignment1/Documentation/medcourse2.JPG">
+</p><hr><br>
+<p align="center">
+ <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab1/Assignment1/Documentation/card1.JPG">
+</p><hr><br>
+<p align="center">
+ <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab1/Assignment1/Documentation/cardenroll.JPG">
+</p><hr><br>
+<p align="center">
+ <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab1/Assignment1/Documentation/cardrev.JPG">
+</p><hr><br>
