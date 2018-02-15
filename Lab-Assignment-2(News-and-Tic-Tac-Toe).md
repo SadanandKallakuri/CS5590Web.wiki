@@ -17,6 +17,6 @@
 
 * <b>Registration Page:</b>This is the registration page of the web application where the first time users can register themselves.<br><br>
 <p align="center">
-  <https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/registrationpage.JPG">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/registrationpage.JPG">
 </p><br>
 
