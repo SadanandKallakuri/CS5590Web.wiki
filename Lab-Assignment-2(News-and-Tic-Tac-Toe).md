@@ -5,5 +5,10 @@
 <hr><br>
 <u><b>Objective:</u></b><br><br>
  Create an app which makes asynchronous calls to the BBC News APIand displays the required content. The page should have provision to display news by<b> topic </b>and <b>source</b>.Each result should at least contain headlines and image of their corresponding articles along with  timestamp  of  published  article.  On  clicking  the image,the  related  article  must  be displayed in a new tab.<br><br>
-<p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/landingpage.JPG">
+<b>1. Create home page, login, registration and Home pages.<b><br> 
+<b>Welcome Page:</b> This is the home page used in our web application. It has options for user to log into the application or to register, if they are new users.<br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/landingpage.JPG  height 600 /><br><br>
+* <b>Login Page:</b> This is the login page of the web application where the user can login using his credentials.<br><br> 
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/loginpage.JPG  height 600 /><br><br>
+* <b>Registration Page:</b>This is the registration page of the web application where the first time users can register themselves.<br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/registrationpage.JPG"  height 600 /><br><br>
