@@ -4,7 +4,7 @@
     Class id : 18<br></i>
 <hr><br>
 <u><b>Objective:</u></b><br><br>
- *Create an app which makes asynchronous calls to the BBC News APIand displays the required content. The page should have provision to display news by<b> topic </b>and <b>source</b>.Each result should at least contain headlines and image of their corresponding articles along with  timestamp  of  published  article.  On  clicking  the image,the  related  article  must  be displayed in a new tab.<br><br>
+<b>1</b>Create an app which makes asynchronous calls to the BBC News APIand displays the required content. The page should have provision to display news by<b> topic </b>and <b>source</b>.Each result should at least contain headlines and image of their corresponding articles along with  timestamp  of  published  article.  On  clicking  the image,the  related  article  must  be displayed in a new tab.<br><br>
 <b>1. Create home page, login, registration and Home pages.<b><br> 
 <b>Welcome Page:</b> This is the home page used in our web application. It has options for user to log into the application or to register, if they are new users.<br><br>
 <p align="center">
@@ -45,15 +45,31 @@
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/appletrre.JPG">
 </p><br><br>
-Some more examples are shown below.<br>
+Some more examples are shown below.<br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/ex1.JPG">
 </p><br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/ex2.JPG">
 </p><br><br>
-
-
-
-
-
+<b>2</b>Develop a Tic-Tac-Toe game with Angular JS.<br>
+A tic tac toe game board is created, there is also a provision to change the size of the board as shown below.<br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/ttthome.JPG">
+</p><br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/ttt2.JPG">
+</p><br><br>
+Some of the screenshots of the game being played, won or drawn are shown below.<br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/ttt3.JPG">
+</p><br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/tttwon.JPG">
+</p><br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/tttwon1.JPG">
+</p><br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/tttdraw.JPG">
+</p><br><br>
