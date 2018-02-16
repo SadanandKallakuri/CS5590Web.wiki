@@ -17,12 +17,25 @@
 * <b>Registration Page:</b>This is the registration page of the web application where the first time users can register themselves by filling up all the required fields.<br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/registrationpager.JPG">
-</p><br>.
+</p>.<br>
 *Once registered the user can login to the website using his credentials and he will be redirected to the home page, which is shown below.<br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/news.JPG">
-</p><br>.
-*In this page, the user can filter the news he wants to read by either choosing the topic which he wants to read or just providing the source or by choosing both the topic and the source of news.
+</p>.<br>
+*In this page, the user can filter the news he wants to read by either choosing the topic which he wants to read or just providing the source or by choosing both the topic and the source of news. The website shows all the relevant headlines filtered in accordance to the user's search and the time it was published along with its associated image. The whole article related to the headlines are displayed on a new tab whenever the user clicks on the respective images. <br><br>
+*<b>Filter by Topic:<b><br> If the users provides only the topic he wishes to search, the website returns all the news related to the topic from all the sources available. The below screenshots shows the retrieved results when the user searches by the topic <b>"Apple"<b>.<br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/apple1.JPG">
+</p>.<br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/apple2.JPG">
+</p>.<br>
+*As mentioned above a slew of articles related to Apple are shown along with its time stamp and respective image. The user can get the whole news related to a topic by clicking on the respective image. An example is shown below, depicting the action of a user clicking on the image.<br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/applere.JPG">
+</p>.<br>  
+
+
 
 
 
