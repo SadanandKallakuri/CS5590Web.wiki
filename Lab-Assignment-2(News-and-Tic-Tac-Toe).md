@@ -45,6 +45,7 @@
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task1-%20News/Documentation/appletrre.JPG">
 </p><br><br>
+Some
 
 
 
