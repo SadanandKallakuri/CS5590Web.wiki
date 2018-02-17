@@ -66,16 +66,16 @@ A tic tac toe game board is created, there is also a provision to change the siz
 </p><br><br>
 <b>Code</b>
 <p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/gridcode.png">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/gridcode.JPG">
 </p><br><br>
 *Game.mark function marks the players’ symbol on the board. It constantly checks whether any player has won by examining the elements of rows,columns and diagonal, every time  a player makes a mark.It keeps track of each move to determine which player should make the next move.<br><br>
 <p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/movestrackcode.png">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/movestrackcode.JPG">
 </p><br><br>
 Some of the screenshots of the game being played, won or drawn are shown below.<br><br>
 <b>Code</b>
 <p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/wincode1.png">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/wincode1.JPG">
 </p><br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab2-%20News%20and%20Tic%20Tac%20Toe/Task2-%20Tic%20Tac%20Toe/Documentation/ttt3.JPG">
