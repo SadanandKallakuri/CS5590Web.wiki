@@ -28,7 +28,7 @@ In the home page of this application, the user can search for videos, by enterin
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%201-%20Youtube/Documentation/cric4.JPG">
 </p>.<br><br>
-<b>2. Visualize twitter friends' list using D3.js.<br></b>
+<b>2. Visualize twitter friends' list using D3.js.<br><br></b>
 *In this application, a user's Twitter friends list is visualized using D3.js. A Drag-able and Drop-able, Zoom-able, Panning, Collapsible Tree with auto-sizing is implemented here.
 The user can type in the screen name of his choice in the search box to get a tree populated with the friends associated with that account. Twitter API has been used to get the friends list, given a screen name. The json data obtained is visualized using D3.js<br>
 When the user can types in the screen name in the search box, the page returns a tree populated with the friends' names associated with that screen name.The below screenshots shows the retrieved results when the user selects the screen name <b>""</b><br><br>  
