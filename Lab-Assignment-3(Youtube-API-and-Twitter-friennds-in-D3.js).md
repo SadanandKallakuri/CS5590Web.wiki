@@ -43,7 +43,7 @@ When the user types in the screen name in the search box, the page returns a tre
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/Screenshot%20(13).png">
 </p>.<br><br>
-*Another example is shown below<br><br>
+*Another example is shown below.<br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/sadanand1.JPG">
 </p>.<br><br>
