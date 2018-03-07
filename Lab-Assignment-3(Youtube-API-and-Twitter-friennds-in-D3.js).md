@@ -34,15 +34,24 @@ The user can type in the screen name of his choice in the search box to get a tr
 When the user types in the screen name in the search box, the page returns a tree populated with the friends' names associated with that screen name.The below screenshots shows the retrieved results when the user selects the screen name <b>""</b><br><br>  
 * The user can enter the keywords related to his search in the search box. The below screenshots shows the retrieved results when the user searches by the topic <b>"ABdeVillliers17"</b>.<br><br>
 <p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%201-%20Youtube/Documentation/cric4.JPG">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/abd1.JPG">
+</p>.<br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/abd2.JPG">
 </p>.<br><br>
 *As mentioned earlier the tree produced is an Drag-able and Drop-able, Zoom-able, Panning, Collapsible one with auto-sizing as shown below.<br><br>
 <p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%201-%20Youtube/Documentation/cric4.JPG">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/Screenshot%20(13).png">
 </p>.<br><br>
 *Another example is shown below<br><br>
 <p align="center">
-  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%201-%20Youtube/Documentation/cric4.JPG">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/sadanand1.JPG">
+</p>.<br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/sadanand2.JPG">
+</p>.<br><br>
+<p align="center">
+  <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%202-%20Twitter/Documentation/sadanand3.JPG">
 </p>.<br><br>
 
 
