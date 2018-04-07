@@ -3,7 +3,7 @@
 <i> Name : Sadanand Kallakuri<br>
     Class id : 18<br></i>
 <hr><br>
-<u><b>Objective:</u></b><br>
+<u><b>Objective:</u></b><br><br>
 1)Welcome page to show the application name and should have two buttons:a)Sign In b)SignUp.<br>
 2)On clicking Sign In button user should provide authentication details in two ways:a)ManualLogin b)Social Login using Facebook or Google or Twitter.<br>
 3)On clicking Sign Up button user should have a form to take basic information from the user and it must take the user to Index Page.<br>
@@ -40,11 +40,12 @@ In this application I have created a login page,registration page and a home pag
 <img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/LoginEntry.JPG"  height="500" width="280" /></div><br><br>
 * On successful login, we are redirected to the home page of our application.<br><br>
 * Below image shows the home page of the application.<br><br>
+<div align="center">
 <img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/HomePage.JPG"  height="500" width="280" /></div><br><br>
 In this page, many options are made available for the user. Such as, go to home(where user can return to home), find(find something on that page), settings(can open settings of the application),search(search something over the internet),an option to signout along with an option for the user to rate the application.
 * Below snippets shows the code implementation used for social login in the application.<br><br>
-<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth1.JPG"  height="500" width="280" /></div><br><br>
-<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth2.JPG"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth1.JPG"  width="650" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth2.JPG"  width="650" /></div><br><br>
 
 
 
