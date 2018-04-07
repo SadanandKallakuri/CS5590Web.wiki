@@ -11,7 +11,7 @@
 ##<b><u> Android:</u></b><br>
 Android is a mobile operating system developed by Google, based on the Linux kernel and designed primarily for touchscreen mobile devices such as smartphones and tablets.It offers a unified approach to development of applications for mobile devices and these applications should be able to run on different devices.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/android.jpg"  height 200 /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/android.jpg"  height 200 /></div><br><br>
 ##<b><u> Software used:</u></b><br>
 Android Studio,java.<br><br>
 ### <b>Android Studio:</b><br>
@@ -22,22 +22,31 @@ Support for building Android Wear apps.<br>
 An Android Virtual Device that is used to run and debug apps.<br>
 Template-based wizards to create common Android designs and components.<br>
 A rich layout editor that allows users to drag-and-drop UI components, option to preview layouts on multiple screen configurations.<br><br>
+<b>Description:</b><br>
 In this application I have created a login page,registration page and a home page. Also social login has been implemented.<br>
 * Below image shows the login page of the application.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Login.png"  height="500" width="280" /></div><br><br>
-* In this page the user can log into the application using their credentials. New users have the option to register by clicking the sign up button.<br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Login.JPG"  height="500" width="280" /></div><br><br>
+* In this page the user can log into the application using their credentials. New users have the option to register by clicking the sign up button. Also social login(using facebook credentials to login to the application) has been implemented for the ease of use for the user.<br><br>
 <h2><b><u>Registration:</u></b><br>
 * Below image shows the registration page of the application.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Signup.png"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Signup.png"  height="500" width="280" /></div><br><br>
 * In the registration page, if the entered passwords do not match, a popup message will be displayed , as shown below.<br><br>.
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Pwds.png"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Pwds.png"  height="500" width="280" /></div><br><br>
 * We have filled the user information as shown above in the registration page and using these info we can login to our application.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/ASE-Spring-2017/blob/master/Lab%204-Android%20Application/Documentation/Login%20entry.png"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/LoginEntry.JPG"  height="500" width="280" /></div><br><br>
 * On successful login, we are redirected to the home page of our application.<br><br>
+* Below image shows the home page of the application.<br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/HomePage.JPG"  height="500" width="280" /></div><br><br>
+In this page, many options are made available for the user. Such as, go to home(where user can return to home), find(find something on that page), settings(can open settings of the application),search(search something over the internet),an option to signout along with an option for the user to rate the application.
+* Below snippets shows the code implementation used for social login in the application.<br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth1.JPG"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth2.JPG"  height="500" width="280" /></div><br><br>
+
+
 
 
 
