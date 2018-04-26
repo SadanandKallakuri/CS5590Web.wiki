@@ -10,7 +10,7 @@
 * <b>Youtube Search:</b><br>
 In the home page of this application, the user can search for videos, by entering the keywords related to his desired search. The page returns a list of videos related to the keyword along with their title and their timestamp. The code has been written to return the five most viewed videos. Youtube Data Api has been used here.<br> <br>
 *<b>Youtube Data API</b><br>
-<code>https://www.googleapis.com/youtube/v3/search/?q='+keyword1+'&maxResults=25&part=snippet&key=AIzaSyCBJCnrdul_dH_8aY4iIhepDx-buSj8PIg&videoDuration=any</code>
+<code>https://www.googleapis.com/youtube/v3/search/?q='+keyword1+'&maxResults=25&part=snippet&key=AIzaSyCBJCnrdul_dH_8aY4iIhepDx-buSj8PIg&videoDuration=any</code><br>
 *The home page of the application is shown below.<br><br>
 <p align="center">
   <img width="650" src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab3-%20Youtube%20and%20Twitter/Task%201-%20Youtube/Documentation/home1.JPG">
