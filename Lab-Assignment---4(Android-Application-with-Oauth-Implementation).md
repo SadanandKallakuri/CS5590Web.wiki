@@ -42,7 +42,7 @@ In this application I have created a login page,registration page and a home pag
 * Below image shows the home page of the application.<br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/HomePage.JPG"  height="500" width="280" /></div><br><br>
-In this page, many options are made available for the user. Such as, go to home(where user can return to home), find(find something on that page), settings(can open settings of the application),search(search something over the internet),an option to signout along with an option for the user to rate the application.
+In this page, many options are made available for the user. Such as, go to home(where user can return to home), find(find something on that page), settings(can open settings of the application),search(search something over the internet),an option to signout along with an option for the user to rate the application.<br>
 * Below snippets shows the code implementation used for social login in the application.<br><br>
 <img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth1.JPG"  width="650" /></div><br><br>
 <img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/oauth2.JPG"  width="650" /></div><br><br>
