@@ -3,7 +3,7 @@
 <i> Name : Sadanand Kallakuri<br>
     Class id : 18<br></i>
 <hr><br>
-## <u><b>Part-1:</u></b> Step Counter App<br>
+<h2><u><b>Part-1:</u></b> Step Counter App<br></h2>
 <b>Pedometer:</b><br><br>
 <div align="center">
 <img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab5-%20Pedometer%20and%20Emotion%20Detection/Documentation/pedo.jpg"  height="500"/></div><br><br>
