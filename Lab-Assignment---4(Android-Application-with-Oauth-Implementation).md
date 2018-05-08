@@ -26,18 +26,18 @@ A rich layout editor that allows users to drag-and-drop UI components, option to
 In this application I have created a login page,registration page and a home page. Also social login has been implemented.<br>
 * Below image shows the login page of the application.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Login.JPG"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Login222.JPG"  height="500" width="280" /></div><br><br>
 * In this page the user can log into the application using their credentials. New users have the option to register by clicking the sign up button. Also social login(using facebook credentials to login to the application) has been implemented for the ease of use for the user.<br><br>
 <h2><b><u>Registration:</u></b></h2><br>
 * Below image shows the registration page of the application.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Signup.png"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Signup111.png"  height="500" width="280" /></div><br><br>
 * In the registration page, if the entered passwords do not match, a popup message will be displayed , as shown below.<br><br>.
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Pwds.png"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/Pwds11.png"  height="500" width="280" /></div><br><br>
 * We have filled the user information as shown above in the registration page and using these info we can login to our application.<br><br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/LoginEntry.JPG"  height="500" width="280" /></div><br><br>
+<img src="https://github.com/SadanandKallakuri/CS5590Web/blob/master/Lab4-%20Android%20Application/Documentation/LoginEntry11.JPG"  height="500" width="280" /></div><br><br>
 * On successful login, we are redirected to the home page of our application.<br><br>
 * Below image shows the home page of the application.<br><br>
 <div align="center">
